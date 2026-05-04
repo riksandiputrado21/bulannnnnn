@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Untuk NonaMoonnnnn ❤️</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #ff9ecf, #ffd6e8, #fff0f6);
+            min-height: 100vh;
+            overflow: hidden; /* Mencegah scroll */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        /* BACKGROUND LOVE MENGAMBANG */
+        .hearts-bg {
+            position: fixed;
+            inset: 0;
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        .heart-float {
+            position: absolute;
+            color: #ff3d7f;
+            animation: naik linear infinite;
+            opacity: .6;
+            text-shadow: 0 0 10px rgba(255, 61, 127, 0.4);
+        }
+
+        @keyframes naik {
+            from { transform: translateY(100vh) scale(.5); opacity: 0; }
+            20% { opacity: 1; }
+            to { transform: translateY(-10vh) scale(1.5); opacity: 0; }
+        }
+
+        /* SLIDER CONTAINER */
+        .slider-container {
+            position: relative;
+            z-index: 10;
+            width: 90%;
+            max-width: 600px;
+            height: 80vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* SLIDE INDIVIDUAL */
+        .slide {
+            position: absolute;
+            width: 100%;
+            opacity: 0;
+            transform: translateY(30px) scale(0.95);
+            transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+            pointer-events: none;
+            visibility: hidden;
+        }
+
+        .slide.active {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+            pointer-events: auto;
+            visibility: visible;
+        }
+
+        /* TEKS DALAM SLIDE */
+        h1 {
+            font-size: clamp(32px, 6vw, 48px);
+            margin-bottom: 20px;
+            text-shadow: 0 0 15px #ff4fa0;
+            animation: glow 2s infinite alternate;
+        }
+
+        @keyframes glow {
+            from { text-shadow: 0 0 10px white, 0 0 20px #ff9ecf; }
+            to { text-shadow: 0 0 25px #ff3d7f, 0 0 35px #ff4fa0; }
+        }
+
+        .romance-text {
+            font-family: 'Dancing Script', cursive;
+            font-size: clamp(28px, 5vw, 36px);
+            color: #d11a5b;
+            line-height: 1.5;
+            text-shadow: 0 2px 5px rgba(255, 255, 255, 0.8);
+            background: rgba(255, 255, 255, 0.4);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(255, 61, 127, 0.2);
+            backdrop-filter: blur(5px);
+        }
+
+        /* BUTTONS */
+        .btn {
+            margin-top: 30px;
+            padding: 14px 35px;
+            border: 2px solid white;
+            border-radius: 50px;
+            background: #ff4f95;
+            color: white;
+            font-family: 'Poppins', sans-serif;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: .3s;
+            box-shadow: 0 8px 20px rgba(255, 61, 127, 0.4);
+        }
+
+        .btn:hover {
+            transform: scale(1.08);
+            background: white;
+            color: #ff4f95;
+            border-color: #ff4f95;
+        }
+
+        /* BINGKAI VIDEO BUNGA & LOVE */
+        .video-container {
+            position: relative;
+            display: inline-block;
+            margin-top: 10px;
+        }
+
+        .video-frame {
+            background: rgba(255, 255, 255, 0.6);
+            padding: 15px;
+            border: 4px dashed #ff4f95;
+            border-radius: 30px;
+            box-shadow: 0 0 30px rgba(255, 79, 149, 0.5);
+            position: relative;
+        }
+
+        .video-frame video {
+            width: 100%;
+            max-width: 280px; /* Ukuran standar layar HP */
+            aspect-ratio: 9/16;
+            object-fit: cover;
+            border-radius: 20px;
+            display: block;
+            background-color: black;
+        }
+
+        /* Hiasan Sudut Bingkai */
+        .decor {
+            position: absolute;
+            font-size: 40px;
+            z-index: 10;
+            filter: drop-shadow(0 4px 6px rgba(0,0,0,0.2));
+            animation: pulseDecor 2s infinite alternate;
+        }
+
+        @keyframes pulseDecor {
+            0% { transform: scale(1) rotate(-5deg); }
+            100% { transform: scale(1.1) rotate(5deg); }
+        }
+
+        .top-left { top: -25px; left: -25px; }
+        .top-right { top: -25px; right: -25px; animation-delay: 0.5s; }
+        .bottom-left { bottom: -25px; left: -25px; animation-delay: 1s; }
+        .bottom-right { bottom: -25px; right: -25px; animation-delay: 1.5s; }
+
+    </style>
+</head>
+<body>
+
+    <!-- Background Love Mengambang -->
+    <div class="hearts-bg" id="hearts-bg"></div>
+
+    <div class="slider-container">
+        
+        <!-- SLIDE 1: Pembukaan -->
+        <div class="slide active" id="slide-0">
+            <h1>Untuk NonaMoonnnnn ❤️</h1>
+            <p class="romance-text" style="background: none; box-shadow: none;">Ada sesuatu yang mau aku sampaikan buat kamu...</p>
+            <button class="btn" onclick="nextSlide(1)">Buka Pesan 💌</button>
+        </div>
+
+        <!-- SLIDE 2 -->
+        <div class="slide" id="slide-1">
+            <div class="romance-text">
+                Kamu Itu Cantik bangettt, kamu baik, kamu lucuu, aku cinta banget sama kamuu❤️
+            </div>
+            <button class="btn" onclick="nextSlide(2)">Lanjut 💕</button>
+        </div>
+
+        <!-- SLIDE 3 -->
+        <div class="slide" id="slide-2">
+            <div class="romance-text">
+                Kalau banyak pilihan di dunia ini, aku bakal tetap pilih kamu❤️.<br><br>
+                Kalau hati ini butuh rumah, tempatnya ya cuma di kamu❤️
+            </div>
+            <button class="btn" onclick="nextSlide(3)">Lanjut 💕</button>
+        </div>
+
+        <!-- SLIDE 4 -->
+        <div class="slide" id="slide-3">
+            <div class="romance-text">
+                Terima kasih sudah hadir dan jadi warna terindah di hari-hariku. 
+                I LOVE YOU SAYANG💖!!<br>
+                Aku punya satu kejutan kecil buat kamu Sayangg...
+            </div>
+            <button class="btn" onclick="nextSlide(4)">Lihat Kejutan 🎥</button>
+        </div>
+
+        <!-- SLIDE 5: VIDEO DENGAN BINGKAI BUNGA/LOVE -->
+        <div class="slide" id="slide-4">
+            <div class="video-container">
+                <!-- Hiasan Sudut -->
+                <div class="decor top-left">🌸</div>
+                <div class="decor top-right">💖</div>
+                <div class="decor bottom-left">💕</div>
+                <div class="decor bottom-right">🌺</div>
+                
+                <!-- Bingkai & Video -->
+                <div class="video-frame">
+                    <!-- Gunakan kamu.mp4 sesuai permintaan -->
+                    <video id="myVideo" controls playsinline>
+                        <source src="bulan.mp4" type="video/mp4">
+                    </video>
+                </div>
+            </div>
+            <br>
+            <button class="btn" onclick="nextSlide(0)" style="margin-top: 40px;">Ulangi 🤍</button>
+        </div>
+
+    </div>
+
+    <script>
+        /* LOGIKA SLIDESHOW */
+        let currentSlide = 0;
+        const totalSlides = 5;
+
+        function nextSlide(index) {
+            // Sembunyikan slide saat ini
+            document.getElementById('slide-' + currentSlide).classList.remove('active');
+            
+            // Atur slide baru
+            currentSlide = index;
+            
+            // Tampilkan slide baru
+            document.getElementById('slide-' + currentSlide).classList.add('active');
+
+            // Autoplay video jika masuk ke slide terakhir (slide-4)
+            let video = document.getElementById("myVideo");
+            if (currentSlide === 4) {
+                video.play().catch(e => console.log("Autoplay dicegah browser, butuh interaksi user."));
+            } else {
+                video.pause();
+            }
+        }
+
+        /* MEMBUAT BACKGROUND LOVE MENGAMBANG */
+        for(let i=0; i<30; i++){
+            let h = document.createElement("div");
+            h.className = "heart-float";
+            h.innerHTML = "💖";
+            h.style.left = Math.random() * 100 + "%";
+            h.style.fontSize = (15 + Math.random() * 20) + "px";
+            h.style.animationDuration = (6 + Math.random() * 5) + "s";
+            h.style.animationDelay = Math.random() * 5 + "s";
+            document.getElementById("hearts-bg").appendChild(h);
+        }
+
+        /* EFEK MUNCUL LOVE SAAT LAYAR DIKLIK */
+        document.body.addEventListener("click", function(e){
+            // Jangan munculkan love jika yang diklik adalah tombol atau video
+            if(e.target.tagName === 'BUTTON' || e.target.tagName === 'VIDEO') return;
+
+            let love = document.createElement("div");
+            love.innerHTML = "❤️";
+            love.style.position = "fixed";
+            love.style.left = (e.clientX - 10) + "px";
+            love.style.top = (e.clientY - 10) + "px";
+            love.style.fontSize = "24px";
+            love.style.pointerEvents = "none";
+            love.style.animation = "flyClick 1s forwards ease-out";
+            love.style.zIndex = "9999";
+            document.body.appendChild(love);
+
+            setTimeout(()=>{
+                love.remove();
+            }, 1000);
+        });
+
+        // Tambahkan keyframe untuk animasi klik lewat JS
+        let style = document.createElement("style");
+        style.innerHTML = `
+        @keyframes flyClick {
+            0% { transform: translateY(0) scale(1); opacity: 1; }
+            100% { transform: translateY(-100px) scale(2); opacity: 0; }
+        }`;
+        document.head.appendChild(style);
+    </script>
+
+</body>
+</html>
